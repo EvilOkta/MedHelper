@@ -1,0 +1,179 @@
+.day-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.day-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.day-header button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.day-header button:hover {
+  background: #f5f5f5;
+}
+
+.today-btn {
+  background: #2196f3 !important;
+  color: white;
+  border-color: #2196f3 !important;
+}
+
+.today-btn:hover {
+  background: #1976d2 !important;
+}
+
+.day-header h3 {
+  flex: 1;
+  font-size: 1.25rem;
+  color: #333;
+  min-width: 200px;
+}
+
+.day-progress {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4caf50;
+  transition: width 0.3s ease;
+}
+
+.day-progress span {
+  font-size: 0.9rem;
+  color: #666;
+  white-space: nowrap;
+}
+
+.day-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.schedule-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border-left: 4px solid #ccc;
+  transition: all 0.2s;
+}
+
+.schedule-item.completed {
+  opacity: 0.7;
+  background: #e8f5e9;
+}
+
+.schedule-item.status-pending {
+  border-left-color: #ff9800;
+}
+
+.schedule-item.status-missed {
+  border-left-color: #f44336;
+}
+
+.schedule-item.status-completed {
+  border-left-color: #4caf50;
+}
+
+.schedule-item-time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  min-width: 80px;
+}
+
+.status-icon-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.25rem;
+  border-radius: 4px;
+  transition: transform 0.2s;
+}
+
+.status-icon-btn:hover {
+  transform: scale(1.2);
+  background: #f5f5f5;
+}
+
+.time {
+  font-weight: 600;
+  color: #333;
+}
+
+.schedule-item-info {
+  flex: 1;
+}
+
+.schedule-item-info h4 {
+  margin: 0 0 0.25rem 0;
+  color: #333;
+}
+
+.schedule-item-info p {
+  margin: 0 0 0.5rem 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.schedule-item-meta {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.food-tag {
+  padding: 0.25rem 0.5rem;
+  background: #e3f2fd;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: #1976d2;
+  text-transform: capitalize;
+}
+
+.schedule-item-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.schedule-item-actions button {
+  padding: 0.5rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.schedule-item-actions button:hover {
+  background: #f5f5f5;
+}

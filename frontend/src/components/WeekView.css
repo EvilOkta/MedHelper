@@ -1,0 +1,186 @@
+.week-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.week-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.week-header button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.week-header button:hover {
+  background: #f5f5f5;
+}
+
+.week-header .today-btn {
+  background: #2196f3 !important;
+  color: white;
+  border-color: #2196f3 !important;
+}
+
+.week-header .today-btn:hover {
+  background: #1976d2 !important;
+}
+
+.week-header h3 {
+  flex: 1;
+  font-size: 1.25rem;
+  color: #333;
+  min-width: 200px;
+}
+
+.week-grid {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.week-days-header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+.week-day-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0.5rem;
+  border-radius: 8px;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.week-day-column:hover {
+  background: #f5f5f5;
+}
+
+.week-day-column.today {
+  background: #e3f2fd;
+}
+
+.week-day-column.past {
+  opacity: 0.7;
+}
+
+.week-day-name {
+  font-size: 0.875rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.week-day-number {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.week-day-number.highlight {
+  background: #2196f3;
+  color: white;
+}
+
+.week-day-summary {
+  margin-top: 0.5rem;
+}
+
+.medication-count {
+  font-size: 0.75rem;
+  color: #666;
+  background: #e0e0e0;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.no-medications {
+  font-size: 1.25rem;
+  color: #ccc;
+}
+
+.expand-btn {
+  display: block;
+  margin-top: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.7rem;
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.expand-btn:hover {
+  background: #1976d2;
+}
+
+.day-medications-list {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.medication-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.35rem;
+  background: #f5f5f5;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.med-time {
+  font-weight: 600;
+  color: #2196f3;
+}
+
+.med-name {
+  color: #333;
+}
+
+.med-dosage {
+  color: #666;
+  font-size: 0.7rem;
+}
+
+.med-actions {
+  display: flex;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+}
+
+.med-actions button {
+  padding: 0.15rem 0.35rem;
+  font-size: 0.8rem;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.med-actions button:hover {
+  background: #e3f2fd;
+}

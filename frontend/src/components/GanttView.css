@@ -1,0 +1,206 @@
+.gantt-view {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.gantt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gantt-header h4 {
+  font-size: 1.25rem;
+  color: #333;
+  margin: 0;
+}
+
+.gantt-hint {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.gantt-container {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  overflow-x: auto;
+}
+
+.gantt-timeline {
+  min-width: 100%;
+  overflow-x: auto;
+}
+
+.gantt-date-header {
+  display: flex;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.gantt-date-cell {
+  flex: 0 0 auto;
+  width: var(--day-width, 12px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 0.7rem;
+  color: #666;
+  border-left: 1px solid #f0f0f0;
+}
+
+.gantt-date-cell.hidden {
+  border-left-color: #f5f5f5;
+}
+
+.gantt-date-cell.weekend {
+  color: #f44336;
+}
+
+.gantt-date-cell.today {
+  font-weight: 700;
+  color: #2196f3;
+  background: rgba(33, 150, 243, 0.1);
+}
+
+.date-day {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.date-month {
+  text-transform: uppercase;
+  font-size: 0.6rem;
+}
+
+.gantt-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.gantt-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+  min-height: 50px;
+}
+
+.gantt-medication-name {
+  width: 180px;
+  font-weight: 500;
+  color: #333;
+  font-size: 0.85rem;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.frequency-label {
+  font-size: 0.65rem;
+  color: #999;
+  font-weight: normal;
+}
+
+.dates-label {
+  font-size: 0.65rem;
+  color: #666;
+}
+
+.gantt-bar-container {
+  flex: 1;
+  position: relative;
+  min-height: 40px;
+}
+
+.gantt-bar-segment {
+  position: absolute;
+  height: 36px;
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+  border-radius: 6px;
+  cursor: grab;
+  transition: transform 0.2s, box-shadow 0.2s;
+  min-width: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gantt-bar-segment:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+  z-index: 10;
+}
+
+.gantt-bar-segment:active {
+  cursor: grabbing;
+}
+
+.gantt-bar-segment[draggable="false"] {
+  cursor: default;
+}
+
+.bar-label {
+  color: white;
+  font-weight: 500;
+  font-size: 0.75rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0 0.5rem;
+  max-width: 100%;
+}
+
+.gantt-row-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.gantt-row-actions button {
+  padding: 0.5rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.gantt-row-actions button:hover {
+  background: #f5f5f5;
+}
+
+.gantt-legend {
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+.legend-info {
+  color: #999;
+  font-size: 0.85rem;
+}

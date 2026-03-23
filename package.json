@@ -1,0 +1,23 @@
+{
+  "name": "medication-reminder-app",
+  "version": "1.0.0",
+  "description": "Приложение для напоминания о приеме лекарственных препаратов",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "init:db": "powershell -ExecutionPolicy Bypass -File ./init-db.ps1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "medication",
+    "reminder",
+    "health"
+  ],
+  "author": "",
+  "license": "MIT"
+}
